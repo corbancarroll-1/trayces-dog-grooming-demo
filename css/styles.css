@@ -142,3 +142,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--navy)}
   .site-nav.is-open{display:block}
   .site-nav ul{flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.4rem;gap:1rem}
 }
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px}
+.gallery figure:nth-child(even) img{border-radius:50% 50% 28px 28px}
+.status{display:flex;width:fit-content;align-items:center;gap:.55rem;margin-top:.8rem;padding:.35rem .9rem;border-radius:99px;background:var(--navy);color:#fff;font-weight:600;font-size:.9rem;text-decoration:none}
+.status .dot{width:9px;height:9px;border-radius:50%;background:#9aa6c3}
+.status.is-open .dot{background:#5fe09a;box-shadow:0 0 0 4px rgba(95,224,154,.25)}
+.status.is-closed .dot{background:var(--pink)}
+.hours-table{margin-top:1.2rem;border-collapse:collapse;min-width:16rem}
+.hours-table caption{text-align:left;font-weight:800;margin-bottom:.3rem}
+.hours-table th,.hours-table td{text-align:left;padding:.4rem 1.2rem .4rem 0;border-bottom:1px solid rgba(20,35,75,.2)}
+.hours-table tr.is-today{font-weight:800}

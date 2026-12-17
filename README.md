@@ -13,9 +13,9 @@ Plain HTML/CSS/JS, no build step.
 |---|---|
 | Name, address, phone, 5.0 / 25 reviews, solo groomer | Google Maps, Dec 2026 |
 | All prices and size bands | **Guess**: typical Central Texas ranges. Confirm |
-| Hours ("by appointment") | **Guess** |
-| Review quotes | Placeholders. Pick real ones with the owner |
-| Before/after photos | Placeholders. Pull from Google/Facebook when available |
+| Hours Tue–Fri 7–5, Sat 7–1, closed Sun–Mon | Google Maps, Dec 2026 |
+| Review quotes, "since 2016" | Short excerpts from Google reviews |
+| Photos | Customer photos from the Google listing. Swap for Trayce's favorites before launch |
 
 The form is a demo and sends nothing. Wire it to a real endpoint and validate on the server before launch.
 Young Serif + Figtree (self-hosted, OFL). Strict CSP, accessible tabs and form, reduced-motion support.
